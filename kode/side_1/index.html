@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oslo Lacrosse</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/century-gothic-paneuropean" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img class="logo-text" src="Logo_text.png">
+            <img class="panda" src="Logo_panda.png">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../side_2/side2.index.html">Bildegalleri</a></li>
+                <li><a href="../side_3/side3.index.html">Info for landmedlemmer</a></li>
+                <li><a href="../side_4/side4.index.html">For nye spillere</a></li>
+                <li><a href="#" id="contactButton">Kontakt oss</a></li>
+
+            </ul>
+        </nav>
+
+         <div id="contactModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2> Kontakt med oss</h2>
+                <form id="contactForm">
+                    <label for="name">Navn:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Meldingen:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <button type="submit">Sende</button>
+                </form>
+            </div>
+        </div>
+    </header>
+    <section class="info">
+        <div class="lacrosse">
+            <h2>Hva er Lacrosse?</h2>
+            <p>
+                Lacrosse er en idrett med lang og stolt historie, helt tilbake til 1600-tallet. Dens opphav var som et
+                spill mellom ulike grupper av urfolk i Nord Amerika og idrettens seremonier er fremdeles preget av deres
+                rike tradisjoner. 
+                Idretten er en lagbasert ballsport som spilles med ti spillere på hvert lag, på en bane omtrent av samme
+                størrelse som en vanlig fotballbane. Det finnes også innendørs lacrosse, kalt indoor eller box lacrosse.
+                Spillerne er utstyrt med køller med en nettlomme i enden (la crosse) som brukes til å fange og kaste
+                ballen mellom spillerne og i mål. Taktisk minner spillet mye om ishockey, hvor du har et offensivt spill
+                som handler om å sette opp spill og skaffe medspillere åpne skudd, mens keeper er beskyttet av en vernet
+                sone rundt målet. For herrer er spillet er svært fysisk og det brukes derfor beskyttelsesutstyr og
+                hjelm.
+                For kvinner er spillet noe annerledes. Nettlommen på crossen er ikke tillatt så dyp som for gutter –
+                dette gjør det enklere å slå ballen ut. Reglene for fysisk kontakt er også mye strengere og jentene
+                bruker dermed mindre beskyttelsesutstyr.
+                Lacrosse i Norge har i dag ca 1.000 aktive spillere i forbundets 16 medlemsklubber. Klubbene er i stor
+                grad tilknyttet universitet og høyskoler, men det er også frittstående klubber. Seriespillet foregår i
+                flere byer som helgeturneringer, med kvalifisering til Norgesmesterskapet som er i juni. I tillegg er
+                det studentmesterskap og mindre turneringer. Forbundet organiserer landslag både for herrer og kvinner,
+                med deltagelse i EM og VM, med gode resultater.
+
+            </p>
+        </div>
+        <div class="oslo-lacrosse">
+            <h2>Oslo Lacrosse (est. 2016)</h2>
+            <p>
+                Oslo lacrosse ble grunnlagt i 2016 av tidligere studentspillere, og er det første damelaget i Norge som
+                ikke
+                hører til et universitet.
+                Vi er et damelag som holder til i Oslo med jenter som har spilt alt fra 0 til 10+ år. Målet vårt er
+                alltid
+                NM-finalen, være mange på trening og ha det gøy sammen når vi spiller.
+                Vi har treninger to ganger i uken, deltar i eliteserien og deltar som regel på utlandsturnering minst én
+                gang i året.
+                Oslo Lacrosse er et selvdrevet lag og har tre spillende trenere som har fordelt ansvarsområde over
+                angrep,
+                midtbane og forsvar.
+                Vi tar imot alle nye spillere, enten om man har lang erfaring eller ønsker å prøve på noe nytt.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <h1>Velkommen til oss!</h1>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="contact-modal.js"></script>
+
+</html>

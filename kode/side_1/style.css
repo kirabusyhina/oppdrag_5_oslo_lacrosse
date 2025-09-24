@@ -1,0 +1,178 @@
+body {
+  font-family: "Century gothic", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url(./goaliefocus_resized.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  overflow-y: hidden;
+  overflow-x: hidden;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-left: 1.042vw;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #94bee6;
+  width: 100%;
+  height: 6.771vw;
+}
+
+.logo-text {
+  height: 4.688vw;
+  justify-content: space-between;
+}
+
+.panda {
+  height: 5.729vw;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  margin-right: 2.083vw;
+}
+
+nav ul li {
+  /*расстояние между li*/
+  margin-left: 1.563vw;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  display: flex;
+  align-items: end;
+  font-size: 1.302vw;
+}
+
+.info {
+  text-align: left;
+  width: 100%;
+  margin-left: 1.042vw;
+}
+
+.info p {
+  margin-bottom: 0.521vw;
+  font-size: 0.938vw;
+  color: rgb(0, 0, 0);
+  padding-bottom: 5.208vw;
+  font-family: "Calibri", sans-serif;
+}
+
+.lacrosse {
+  background-color: #94bee6cd;
+  border-radius: 1vw;
+  position: relative;
+  width: 90%;
+  height: 15.625vw;
+  padding: 1.042vw; /* La til polstring for å flytte teksten bort fra kantene */
+  box-sizing: border-box; 
+  margin-top: 80px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.oslo-lacrosse {
+  background-color: #94bee6cd;
+  border-radius: 1vw;
+  position: relative;
+  height: 200px;
+  width: 90%;
+  padding: 1.042vw; 
+  box-sizing: border-box; 
+  margin-top: 5.208vw;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+footer {
+  color: white;
+  text-align: center;
+  padding: 1.042vw 0;
+  margin-top: 1.563vw;
+}
+
+.footer-content h2 {
+  margin: 0;
+  font-size: 2.5em;
+  font-weight: 700;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 1.042vw;
+  border-radius: 1.042vw;
+  width: 90%;
+  max-width: 20.833vw;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: slideIn 0.4s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-1.042vw);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.close {
+  position: absolute;
+  top: 0.625vw;
+  right: 0.833vw;
+  font-size: 1.458vw;
+  cursor: pointer;
+}
+
+input,
+textarea {
+  width: 90%;
+  padding: 0.417vw;
+  margin: 0.313vw 0 0.625vw;
+  border: 0.052vw solid #ccc;
+  border-radius: 0.313vw;
+}
+
+button {
+  background-color: #94bee6;
+  color: white;
+  border: none;
+  padding: 0.521vw 0.833vw;
+  border-radius: 0.313vw;
+  cursor: pointer;
+}
+

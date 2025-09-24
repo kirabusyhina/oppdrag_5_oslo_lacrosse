@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oslo Lacrosse - Info for landmedlemmer</title>
+    <link rel="stylesheet" href="side3.style.css">
+    <link href="https://fonts.cdnfonts.com/css/century-gothic-paneuropean" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img class="logo-text" src="./logo/Logo_text.png">
+            <img class="panda" src="./logo/Logo_panda.png">
+        </div>
+
+        <div class="header-title">
+            <p>Info for ladmedlemmer</p>
+        </div>
+
+        <nav>
+            <a href="../side_1/index.html"><img src="./logo/home_icon_2.png"></a>
+            <a href="#" id="contactButton"> <img src="./logo/contact_logo.png"></a>
+        </nav>
+
+         <div id="contactModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2> Kontakt med oss</h2>
+                <form id="contactForm">
+                    <label for="name">Navn:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Meldingen:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <button type="submit">Sende</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="box narrow">
+            <h3>Treningsbaner:</h3>
+                <p>Frogner Stadion</p>
+                <p>Linderud kunstgressbane</p>
+        </div>
+
+        <div class="box narrow">
+            <h3>Treningstider:</h3>
+            <p>Tirsdager 19:30-21:30 Linderud kunstgressbane</p>
+            <p>Torsdager 20:00-21:30 Frogner stadion</p>
+        </div>
+
+        <div class="box wide">
+            <h3>Terminliste:</h3>
+                <p>Fredag 17. september kl 20.15–22.00, Frogner</p>
+                <p>Fredag 24. september kl 20.15–22.00 Linderud</p>
+                <p>Tirsdag 14. oktober kl 20.15–22.00 Frogner</p>
+                <p>Onsdag 27. oktober kl 19.00–20.15 Domus</p>
+        </div>
+
+        <div class="box medium">
+            <h3>Kamper hvor Oslo skal dømme og være i sekretariat:</h3>
+                <p>Tirsdag, 31. august, kl 20.15–22.00, Linderud</p>
+                <p>Onsdag, 22. september kl 17:30–19.00 Domus</p>
+            <h3>Kvalifisering til NM:</h3>
+            <h4>Fredag–søndag 22–24 September</h4>
+                <p>Oslo – BSI Owls fredag kl 16.00–17.30</p>
+                <p>Christiania – Oslo lørdag kl 09.00–10.30</p>
+                <p>GSI Grizzlies – Oslo lørdag kl 13.30–15.00</p>
+                <p>Oslo – Saints søndag kl 11.00–12.30</p>
+        </div>
+
+        <div class="box medium">
+            <h3>Meritter – NM:</h3>
+                <p>Gull '17</p>
+                <p>Sølv '18</p>
+                <p>Sølv '19</p>
+                <p>Gull '22</p>
+                <p>Sølv '23</p>
+                <p>Gull '24</p>
+            <h4>KGC (EM for klubb-lag):</h4>
+                <p>6. plass '17</p>
+                <p>6. plass '19</p>
+                <p>4. plass '24</p>
+        </div>
+
+        <div class="box narrow">
+            <h3>Lenker til nyttige nettsider:</h3>
+                <p><a href="https://amerikanskeidretter.no/forbund/" target="_blank">amerikanskeidretter.no</a></p>
+                <p><a href="https://www.skadefri.no" target="_blank">skadefri.no</a></li>
+                <p><a href="https://www.facebook.com/antidopingnorge/" target="_blank">Antidoping Norge på Facebook</a>
+                </p>
+        </div>
+
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="contact-modal.js"></script>
+
+</html>
